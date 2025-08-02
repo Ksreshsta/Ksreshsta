@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Kumbhum Sreshsta
 
-<!--
-**Ksreshsta/Ksreshsta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I'm new to GitHub and excited to start my journey into the world of coding and development.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I’m currently learning programming and exploring different technologies.
+- 🛠️ I'm interested in web development, open-source, and building creative projects.
+- 🎯 My goal is to become a skilled developer and contribute to meaningful software.
+
+## 📚 What I’m Learning
+
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Python (beginner level)
+
+## 📫 Contact Me
+
+- Email: *[your-email@example.com]*
+
+Thanks for stopping by! Stay tuned for updates as I grow and share my work. 😊
